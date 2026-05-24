@@ -2,7 +2,7 @@
 Node.js is what lets you run the app on your computer.
 
 Go to https://nodejs.org
-Click the big "LTS" download button (the one on the left)
+Click the big download button 
 Open the downloaded file and follow the install steps — just keep clicking Next
 
 2. Install Git
